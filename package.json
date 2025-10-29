@@ -1,0 +1,17 @@
+{
+  "name": "ai-interview-platform",
+  "version": "1.0.0",
+  "description": "AI-Powered Interview Preparation Platform",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm start",
+    "install-deps": "cd server && npm install && cd ../client && npm install",
+    "start": "node quick-start.js",
+    "fast": "node fast-start.js",
+    "clean-start": "taskkill /F /IM node.exe 2>nul & timeout /t 2 /nobreak >nul & npm run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
