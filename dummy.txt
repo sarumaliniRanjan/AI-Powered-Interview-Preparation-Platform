@@ -1,0 +1,4 @@
+This is a dummy file created for testing Git push functionality.
+
+Created on: 2024
+Purpose: Testing version control workflow
